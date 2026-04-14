@@ -1,0 +1,1 @@
+© Copyright [Miygteet On GitHub](https://github.com/Miygteet) 2026
