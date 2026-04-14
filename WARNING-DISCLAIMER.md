@@ -1,0 +1,1 @@
+By using a public proxy, you are sending every single thing you do including passwords you type or private data you view through a third-party server you don't control. **Never log into any accounts using a proxy browser.**
